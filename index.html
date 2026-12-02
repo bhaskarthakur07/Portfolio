@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bhaskar Thakur | AI & Automation Engineer</title>
+  <meta name="description" content="Portfolio of Bhaskar Thakur, B.Tech CSE student building offline, privacy-first AI agent pipelines with Ollama and n8n." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#home" class="logo">bhaskar<span>.dev</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">◐</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="mono tag">&gt; hello, world</p>
+      <h1>I'm <span class="grad">Bhaskar Thakur</span>.</h1>
+      <h2 class="typing"><span id="typed"></span><span class="cursor">|</span></h2>
+      <p class="lead">B.Tech CSE student building fully offline, privacy-first AI agent pipelines with Ollama, n8n and open-source models.</p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">View projects</a>
+        <a href="#contact" class="btn">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <h3 class="section-title"><span class="mono">01.</span> About</h3>
+      <div class="about-grid">
+        <p>I'm a Computer Science student at Dronacharya College of Engineering, Gurgaon, specialising in AI automation and local LLM deployment. I like building systems that run entirely on local hardware, with no cloud APIs and no data leaving the machine.</p>
+        <p>I work in Java, I'm learning React for the front end, and I'm exploring Claude AI integration and prompt engineering. I'm looking for opportunities to apply AI automation to real problems in AI-first teams.</p>
+      </div>
+      <ul class="stats">
+        <li><strong>3rd</strong><span>Year B.Tech CSE</span></li>
+        <li><strong>3</strong><span>Local LLMs benchmarked</span></li>
+        <li><strong>100%</strong><span>Offline pipeline</span></li>
+      </ul>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h3 class="section-title"><span class="mono">02.</span> Skills</h3>
+      <div class="skill-grid">
+        <div class="card">
+          <h4>Programming</h4>
+          <div class="chips"><span>C</span><span>C++</span><span>Java</span></div>
+        </div>
+        <div class="card">
+          <h4>AI &amp; LLMs</h4>
+          <div class="chips"><span>Ollama</span><span>Mistral</span><span>LLaMA</span><span>Phi-3</span><span>Claude AI</span><span>Prompt Engineering</span></div>
+        </div>
+        <div class="card">
+          <h4>Automation &amp; Agents</h4>
+          <div class="chips"><span>n8n</span><span>AI Agent Pipelines</span><span>Air-gapped AI</span></div>
+        </div>
+        <div class="card">
+          <h4>Web</h4>
+          <div class="chips"><span>React (learning)</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
+        <div class="card">
+          <h4>Tooling</h4>
+          <div class="chips"><span>Git</span><span>VS Code</span><span>REST APIs</span><span>Vibe Coding</span></div>
+        </div>
+        <div class="card">
+          <h4>Concepts</h4>
+          <div class="chips"><span>Agentic AI</span><span>RAG basics</span><span>Fine-tuning awareness</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h3 class="section-title"><span class="mono">03.</span> Projects</h3>
+      <div class="project-grid">
+        <article class="card project">
+          <h4>Fully Offline AI Agent Pipeline</h4>
+          <p>A privacy-first agent pipeline with zero dependency on cloud APIs or internet. Ollama serves Mistral, LLaMA and Phi-3 locally, while n8n orchestrates multi-step workflows covering inference, data transformation and automated decisions.</p>
+          <ul>
+            <li>Benchmarked three models on speed, accuracy and resource usage on consumer hardware</li>
+            <li>Picks the best model per task</li>
+            <li>Demonstrates air-gapped AI deployment</li>
+          </ul>
+          <div class="chips"><span>n8n</span><span>Ollama</span><span>Mistral</span><span>LLaMA</span><span>Phi-3</span></div>
+        </article>
+
+        <article class="card project">
+          <h4>Claude AI Integration &amp; Prompt Engineering</h4>
+          <p>Integrated Claude AI into an n8n workflow for text processing, summarisation and classification, using structured prompts to keep output format consistent across automated runs.</p>
+          <ul>
+            <li>Structured prompts for reliable output</li>
+            <li>Extending automation with Java-based API interaction</li>
+          </ul>
+          <div class="chips"><span>Claude API</span><span>n8n</span><span>Java</span></div>
+        </article>
+
+        <article class="card project">
+          <h4>Employee Management System</h4>
+          <p>A fully frontend employee management app built in React, running entirely in the browser with no backend. Built as hands-on practice while learning React components.</p>
+          <div class="chips"><span>React</span></div>
+        </article>
+
+        <article class="card project">
+          <h4>Java OOP Console Application</h4>
+          <p>A modular academic console app applying inheritance, encapsulation, polymorphism and abstraction with an emphasis on clean, maintainable code.</p>
+          <div class="chips"><span>Java</span><span>OOP</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="reveal">
+      <h3 class="section-title"><span class="mono">04.</span> Education &amp; Achievements</h3>
+      <div class="timeline">
+        <div class="item">
+          <span class="mono">2024 – 2028</span>
+          <h4>B.Tech, Computer Science &amp; Engineering</h4>
+          <p>Dronacharya College of Engineering, Gurgaon. Coursework: Data Structures, OOP, Computer Networks, Algorithms. Active in hackathons, tech fests and AI study groups.</p>
+        </div>
+        <div class="item">
+          <span class="mono">Achievement</span>
+          <h4>Built an offline LLM agent system in 2nd year</h4>
+          <p>Self-built and deployed a fully functional offline LLM agent system, beyond the standard curriculum.</p>
+        </div>
+        <div class="item">
+          <span class="mono">Certificates</span>
+          <h4>Hackathon &amp; programming certificates</h4>
+          <p>College and inter-college hackathon participation, plus programming and language proficiency certificates.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h3 class="section-title"><span class="mono">05.</span> Contact</h3>
+      <p class="lead">Open to internships and opportunities in AI automation. Say hello.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:bhaskarthakur0811@gmail.com">bhaskarthakur0811@gmail.com</a>
+        <!-- Add your real links below, then remove the comment markers -->
+        <!-- <a class="btn" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a> -->
+        <!-- <a class="btn" href="https://linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a> -->
+        <!-- <a class="btn" href="resume.pdf" download>Download resume</a> -->
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Bhaskar Thakur · Gurgaon, India</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
